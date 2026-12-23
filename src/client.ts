@@ -43,8 +43,8 @@ import {
   APIResponseError,
 } from './errors.js';
 
-const DEFAULT_BASE_URL = 'https://api.newdb.net/v2';
-const TEST_BASE_URL = 'https://api.newdb.net/test/v2';
+const DEFAULT_BASE_URL = 'https://api.newdb.ru/v2';
+const TEST_BASE_URL = 'https://api.newdb.ru/test/v2';
 const DEFAULT_TEST_TOKEN = 'test_token_newdb_sandbox';
 
 export class PersonApi {

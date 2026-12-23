@@ -1,6 +1,6 @@
 {
   "name": "@newdb/sdk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official TypeScript & Node.js SDK for NewDB REST API (Verification of Individuals, Legal Entities, Passports, FNS, FSSP, Bankruptcy, Pledge, Courts in Russia/CIS)",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
@@ -24,7 +24,7 @@
   ],
   "author": "NewDB Team <access@newdb.net>",
   "license": "MIT",
-  "homepage": "https://newdb.net",
+  "homepage": "https://newdb.ru",
   "repository": {
     "type": "git",
     "url": "https://github.com/newdb-api/newdb-node.git"

@@ -1,6 +1,6 @@
 # @newdb/sdk
 
-Официальный TypeScript / JavaScript SDK для работы с [NewDB REST API](https://newdb.net) — проверкой физических лиц, юридических лиц, иностранных граждан, залогов, недвижимости и судебных дел по официальным реестрам РФ (ФНС, ФССП, МВД, Федресурс, КАД Арбитр, ЕГРЮЛ, ЕГРИП, Нотариат, ГАС Правосудие).
+Официальный TypeScript / JavaScript SDK для работы с [NewDB REST API](https://newdb.ru) — проверкой физических лиц, юридических лиц, иностранных граждан, залогов, недвижимости и судебных дел по официальным реестрам РФ (ФНС, ФССП, МВД, Федресурс, КАД Арбитр, ЕГРЮЛ, ЕГРИП, Нотариат, ГАС Правосудие).
 
 [![npm version](https://img.shields.io/npm/v/@newdb/sdk.svg)](https://www.npmjs.com/package/@newdb/sdk)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
@@ -61,7 +61,7 @@ run().catch(console.error);
 ```typescript
 import { NewDBClient } from '@newdb/sdk';
 
-// Активация тестового контура https://api.newdb.net/test/v2
+// Активация тестового контура https://api.newdb.ru/test/v2
 const client = new NewDBClient({ testMode: true });
 
 // Либо через переменную окружения:
@@ -129,6 +129,6 @@ const foreignHtml = await client.generateAggregatedReport(requestIds, 'complex_f
 
 ## Документация и контакты
 
-* Документация API: [https://newdb.net/docs](https://newdb.net/docs)
+* Документация API: [https://newdb-api.github.io/newdb-ru-docs/](https://newdb-api.github.io/newdb-ru-docs/)
 * Запрос токена: [access@newdb.net](mailto:access@newdb.net)
 * Лицензия: MIT
