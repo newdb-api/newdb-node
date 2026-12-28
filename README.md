@@ -82,6 +82,19 @@ runTest();
 
 ---
 
+## Проверка подписи webhook
+
+```typescript
+import { verifyWebhook } from '@newdb/sdk';
+
+// rawBody — тело запроса в исходном виде, до разбора JSON
+if (!verifyWebhook('whsec_...', rawBody, req.headers)) {
+  return res.status(401).end();
+}
+```
+
+Секрет создаётся запросом `POST https://api.newdb.net/v2/webhook-secret` с заголовком `X-API-KEY`.
+
 ## Поддерживаемые методы
 
 ### Физические лица (`client.person.*`)
